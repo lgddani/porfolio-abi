@@ -275,7 +275,7 @@ em { font-style: italic; color: var(--accent); font-weight: 600; }
 
 .hero-grid {
   display: grid; gap: 3rem;
-  align-items: center;
+  align-items: start;
 }
 .hero-content { max-width: 620px; }
 .hero-eyebrow { margin-bottom: 1.1rem; }
